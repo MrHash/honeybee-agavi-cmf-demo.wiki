@@ -1,4 +1,4 @@
-#Entity Configuration 
+<!-- #Entity Configuration -->
 When a new resource is scaffolded, a number of XML files are generated which contain the entity type configuraton details. Inside our `HBDemo_Commenting` module we will modify the following files for each entity type according our schema design.
 
  * `config/Owner/entity_schema/aggregate_root.xml`
