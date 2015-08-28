@@ -1,7 +1,7 @@
 <!-- #Processes -->
 Processes are configurable state machine driven operations that are performed according to a set of conditions. They are typically triggered by specific events occurring in the system. 
 
-So far we have already [configured an event handler](./Event-Handling.md) to synchronise referenced entity data in our projections. This is sufficient for mirroring values but in the case of workflow state changes, they are not cascaded to the referencing entities. This would mean that deleting an *owner* would not mark its *topics* as deleted, and since the *owner* reference does not exist in the *topic* no changes are made to that projection. In order to handle this we will define a process to propagate workflow state changes.
+So far we have already [[configured an event handler|Event-Handling]] to synchronise referenced entity data in our projections. This is sufficient for mirroring values but in the case of workflow state changes, they are not cascaded to the referencing entities. This would mean that deleting an *owner* would not mark its *topics* as deleted, and since the *owner* reference does not exist in the *topic* no changes are made to that projection. In order to handle this we will define a process to propagate workflow state changes.
 
 We start by writing a process state machine which defines how to handle entity state propagation.
 
