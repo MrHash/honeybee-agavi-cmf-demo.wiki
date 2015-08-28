@@ -1,4 +1,4 @@
-#Event Handling
+<!-- #Event Handling -->
 Domain events are broadcast on a domain event bus as valid commands are applied across the system. Each resource listens for relevant events that arrive on the bus, and can also be configured to listen to events that occur on other resources in order to perform related operations.
 
 ##Propogating entity changes
