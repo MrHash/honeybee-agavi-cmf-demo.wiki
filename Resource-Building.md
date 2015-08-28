@@ -1,4 +1,4 @@
-#Resource Building
+<!-- #Resource Building -->
 Now that all of our entity types and workflows are configured, we can generate the models and associated Elasticsearch type mappings. We use the underlying [Trellis][1] library to build our class structures. 
 
 When your run the following command You will be prompted to choose an aggregate root type you would like to build. The utility will then ask you which migration folder you would like to store the automatically generated Elasticsearch mapping file. Pick the migration name that contains the name of the resource you are building.

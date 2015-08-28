@@ -1,4 +1,4 @@
-<!--#Data Fixtures-->
+<!-- #Data Fixtures -->
 When developing an application, data fixtures are particularly helpful so we can focus on feature development instead of data entry. They can also be useful when setting up testing in a system. 
 
 ##Creating a fixture

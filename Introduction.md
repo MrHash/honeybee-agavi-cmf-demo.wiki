@@ -1,4 +1,4 @@
-#Introduction
+<!-- #Introduction -->
 This cookbook provides an example of how to to build a demo application based on a [Honeybee][1] library integration with the [Agavi][2] MVC framework.
 
 The demonstration application is based on the domain of a simple public commenting system in the style of [Disqus][3]. The basic idea is that **Owners** will be able to create **Accounts** and add **Comments** to **Topics**.

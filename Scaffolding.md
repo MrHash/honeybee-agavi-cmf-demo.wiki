@@ -1,4 +1,4 @@
-#Scaffolding
+<!-- #Scaffolding -->
 In order to build an application we need to create a new module representing our domain and define the resources and entity types. Much of the configuration of the system can be done without writing code, using convenient command line tools and XML configuration.
 
 ---

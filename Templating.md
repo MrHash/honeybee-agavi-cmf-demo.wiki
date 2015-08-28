@@ -1,4 +1,4 @@
-#Templating
+<!-- #Templating -->
 The administration interface can be easily configured to show data from our resources and provide input forms for creating or modifying data. The files we are interested in configuring are as follows:
 
  * `impl/Owner/Collection/Collection.view_templates.xml`

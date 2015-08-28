@@ -1,4 +1,4 @@
-#Migration
+<!-- #Migration -->
 Migrations are used to manage the state of the data stores and data in the system. A simple and flexible migration system is provided within Honeybee project applications. 
 
 ##Listing migrations
